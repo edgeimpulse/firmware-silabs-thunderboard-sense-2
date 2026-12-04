@@ -171,6 +171,7 @@ include:
       - path: edge-impulse-sdk/dsp/ei_eeg.hpp
       - path: edge-impulse-sdk/dsp/ei_flatten.h
       - path: edge-impulse-sdk/dsp/ei_hr.hpp
+      - path: edge-impulse-sdk/dsp/ei_out.h
       - path: edge-impulse-sdk/dsp/ei_profiler.h
       - path: edge-impulse-sdk/dsp/ei_utils.h
       - path: edge-impulse-sdk/dsp/ei_vector.h
